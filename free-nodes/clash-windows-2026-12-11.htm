@@ -389,9 +389,14 @@ A：完全可以。如果将来重新安装，保留原配置将大大节省设�
         VLESS 去掉了内置加密，依赖 TLS 层安全，减少被 DPI 检测的特征。结合 XTLS 或 Reality 模式，可以更好地隐藏流量，提高在高封锁网络中的稳定性与隐蔽性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 可以替换 Clash 的 YAML 配置吗？</h5></div>
+    <div class="panel-heading"><h5>Surfboard 在 iOS 上无法连接时如何调试？</h5></div>
     <div class="panel-body">
-        可以。Sing-box 原生支持解析 Clash YAML 配置，并自动转换为自身 JSON 结构。节点和规则基本兼容，但部分脚本和自定义插件可能需要手动调整。<hr />    </div>
+        检查 iOS 的 VPN 配置权限是否授予，确认订阅链接或手动配置填写无误；查看 Surfboard 的日志或诊断页面，查看是否为 DNS 问题、TLS 错误或节点超时，并尝试切换节点或重启应用。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 协议和混淆选择如何影响稳定性？</h5></div>
+    <div class="panel-body">
+        根据网络封锁情况选择合适协议和混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量。合理组合可提升抗封锁能力和连接稳定性，确保节点长期可用，优化网络访问。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Potatso Lite 如何导入 URL 格式的订阅？</h5></div>
@@ -399,14 +404,14 @@ A：完全可以。如果将来重新安装，保留原配置将大大节省设�
         在 Potatso Lite 的配置页点击“导入”，粘贴订阅链接并确认导入。系统会自动解析节点列表，可在主界面查看并选择不同线路。部分机场支持一键导入格式，省去手动配置步骤。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>如何配置 Clash 以支持局域网内设备共享代理？</h5></div>
+    <div class="panel-heading"><h5>QuantumultX 支持按端口和协议分流吗？</h5></div>
     <div class="panel-body">
-        启用 Clash 的 HTTP/SOCKS5 本地监听并在局域网设备上设置该代理地址为网关；若使用 TUN 模式需配合路由器或透明代理实现全局共享，注意开启访问控制避免未经授权的外部访问。<hr />    </div>
+        支持。QuantumultX 可以按 TCP、UDP、端口和应用协议分流流量，结合策略组使用，确保游戏、视频和广告屏蔽走最优节点，提高访问速度和网络稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 在 iOS 上无法连接时如何调试？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 可以替换 Clash 的 YAML 配置吗？</h5></div>
     <div class="panel-body">
-        检查 iOS 的 VPN 配置权限是否授予，确认订阅链接或手动配置填写无误；查看 Surfboard 的日志或诊断页面，查看是否为 DNS 问题、TLS 错误或节点超时，并尝试切换节点或重启应用。<hr />    </div>
+        可以。Sing-box 原生支持解析 Clash YAML 配置，并自动转换为自身 JSON 结构。节点和规则基本兼容，但部分脚本和自定义插件可能需要手动调整。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>V2Ray 如何通过策略组优化海外网站访问？</h5></div>
@@ -414,24 +419,19 @@ A：完全可以。如果将来重新安装，保留原配置将大大节省设�
         策略组可根据延迟和地理位置自动选择最佳节点访问海外网站。结合路由规则，可实现国内流量直连，国外流量通过代理，提高访问速度，降低延迟和连接不稳定风险。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash Premium 与普通版本有什么区别？</h5></div>
-    <div class="panel-body">
-        Clash Premium 是增强版，支持更多功能如 TUN 模式、本地 DNS 解析、脚本规则和自定义代理链。它能实现更细致的流量控制和兼容更多协议，适合对网络有高级需求的用户使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 与 Shadowrocket 有什么区别？</h5></div>
     <div class="panel-body">
         两者都是 iOS 上的代理工具。Shadowrocket 功能更全面、更新更频繁，而 Surfboard 以轻量和快速见长。若只需简单分流与节点切换，Surfboard 足以满足日常使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 支持按端口和协议分流吗？</h5></div>
+    <div class="panel-heading"><h5>Clash Premium 与普通版本有什么区别？</h5></div>
     <div class="panel-body">
-        支持。QuantumultX 可以按 TCP、UDP、端口和应用协议分流流量，结合策略组使用，确保游戏、视频和广告屏蔽走最优节点，提高访问速度和网络稳定性。<hr />    </div>
+        Clash Premium 是增强版，支持更多功能如 TUN 模式、本地 DNS 解析、脚本规则和自定义代理链。它能实现更细致的流量控制和兼容更多协议，适合对网络有高级需求的用户使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 协议和混淆选择如何影响稳定性？</h5></div>
+    <div class="panel-heading"><h5>如何配置 Clash 以支持局域网内设备共享代理？</h5></div>
     <div class="panel-body">
-        根据网络封锁情况选择合适协议和混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量。合理组合可提升抗封锁能力和连接稳定性，确保节点长期可用，优化网络访问。    </div>
+        启用 Clash 的 HTTP/SOCKS5 本地监听并在局域网设备上设置该代理地址为网关；若使用 TUN 模式需配合路由器或透明代理实现全局共享，注意开启访问控制避免未经授权的外部访问。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -479,16 +479,16 @@ A：完全可以。如果将来重新安装，保留原配置将大大节省设�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-12-4-clash-node.htm" title="「12月4日」最高速度22.9M/S，2026年NekoBox每天更新免费节点订阅链接">「12月4日」最高速度22.9M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-10-free-v2ray.htm" title="「12月10日」最高速度20.4M/S，2026年NekoBox每天更新免费节点订阅链接">「12月10日」最高速度20.4M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-15.htm" title="「11月15日」最高速度20.9M/S，2026年NekoBox每天更新免费节点订阅链接">「11月15日」最高速度20.9M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-1.htm" title="「12月1日」最高速度20.3M/S，2026年NekoBox每天更新免费节点订阅链接">「12月1日」最高速度20.3M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-12-15.htm" title="「12月15日」最高速度19.9M/S，2026年NekoBox每天更新免费节点订阅链接">「12月15日」最高速度19.9M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-node-share.htm" title="「11月10日」最高速度20.2M/S，2026年NekoBox每天更新免费节点订阅链接">「11月10日」最高速度20.2M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-12-2-node-share.htm" title="「12月2日」最高速度21.7M/S，2026年NekoBox每天更新免费节点订阅链接">「12月2日」最高速度21.7M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-ssr-subscribe.htm" title="「11月16日」最高速度19.1M/S，2026年NekoBox每天更新免费节点订阅链接">「11月16日」最高速度19.1M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-clash-node.htm" title="「11月20日」最高速度18.3M/S，2026年NekoBox每天更新免费节点订阅链接">「11月20日」最高速度18.3M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-clash-subscribe-2026-11-9.htm" title="「11月9日」最高速度21.3M/S，2026年NekoBox每天更新免费节点订阅链接">「11月9日」最高速度21.3M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-30-free-v2ray.htm" title="「11月30日」最高速度20.2M/S，2026年NekoBox每天更新免费节点订阅链接">「11月30日」最高速度20.2M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-node-subscribe.htm" title="「11月26日」最高速度20.9M/S，2026年NekoBox每天更新免费节点订阅链接">「11月26日」最高速度20.9M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-12-9.htm" title="「12月9日」最高速度19.4M/S，2026年NekoBox每天更新免费节点订阅链接">「12月9日」最高速度19.4M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-4-clash-node.htm" title="「12月4日」最高速度22.9M/S，2026年NekoBox每天更新免费节点订阅链接">「12月4日」最高速度22.9M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-18-clash-node.htm" title="「12月18日」最高速度19.5M/S，2026年NekoBox每天更新免费节点订阅链接">「12月18日」最高速度19.5M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-12-19.htm" title="「12月19日」最高速度19.7M/S，2026年NekoBox每天更新免费节点订阅链接">「12月19日」最高速度19.7M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-clash-node.htm" title="「12月8日」最高速度22.4M/S，2026年NekoBox每天更新免费节点订阅链接">「12月8日」最高速度22.4M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-12-13.htm" title="「12月13日」最高速度19.7M/S，2026年NekoBox每天更新免费节点订阅链接">「12月13日」最高速度19.7M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-12-7.htm" title="「12月7日」最高速度21.6M/S，2026年NekoBox每天更新免费节点订阅链接">「12月7日」最高速度21.6M/S，2026年NekoBox每天更新免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -500,7 +500,7 @@ A：完全可以。如果将来重新安装，保留原配置将大大节省设�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
